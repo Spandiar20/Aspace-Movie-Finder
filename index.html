@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Series & TV-shows</title>
+</head>
+<body>
+
+    <div>
+        <marquee class="pageTitleBg"><div>WELCOME</div></marquee>
+        <div class="pageTitle">Series & TV-shows</div>
+        <div class="inputBoxes">
+            <div class="searchInputBox">
+                <label for="searchInput">Show name: </label>
+                <input type="text" id="searchInput" placeholder="Search for a TV-show...">
+            </div>
+
+            <div class="bottomInputBoxes">
+                <div class="yearFilter">
+                    <span>Movies </span>
+                
+                    <div class="yearInputBox">
+                        <div>
+                            <label for="">from: </label>
+                            <input type="number" id="min--yearInput" placeholder="Year (2020)">
+                        </div>
+                        
+                        <div>
+                            <label for="">to: </label>
+                            <input type="number" id="max--yearInput" placeholder="Year (2023)">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="yearFilter">
+                    <span>Ratings </span>
+                    <div class="ratingInputBox">
+                        <div>
+                            <label for="">from: </label>
+                            <input type="number" id="min--ratingInput" placeholder="30">
+                        </div>
+                    
+                        <div>
+                            <label for="">to: </label>
+                            <input type="number" id="max--ratingInput" placeholder="80">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="searchBtn">🔎 Search</button>
+        </div>
+        <ul id="TVshows">
+        </ul>
+    </div>
+    
+</body>
+<script src="script.js"></script>
+</html>

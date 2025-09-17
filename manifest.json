@@ -1,0 +1,14 @@
+{
+    "name": "Streaming Movies & TV-shows",
+    "version": "1.0.0",
+    "description": "Get latest movies and TV-shows from various streaming platforms.",
+    "manifest_version": 3,
+    "author": "Saman",
+    "action": {
+        "default_popup": "index.html",
+        "default_title": "Streaming Movies & TV-shows"
+    },
+    "icons": {
+        "48": "48.png"
+    }
+}
